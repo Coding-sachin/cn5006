@@ -1,8 +1,7 @@
-
-const dateofBirth = "12/12/1980";
+const dateofBirth = "31/10/2003";
 
 const getStudentName = () => {
-    return "write your name here";
+    return "Sachin";
 };
 
 const getCampusName = () => {
