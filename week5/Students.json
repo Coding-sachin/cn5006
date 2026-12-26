@@ -1,0 +1,17 @@
+{
+  "Student1": {
+    "name": "Sachin",
+    "age": 22,
+    "course": "Computer Science"
+  },
+  "Student2": {
+    "name": "Aakash",
+    "age": 23,
+    "course": "Computer Science"
+  },
+  "Student3": {
+    "name": "NHQ",
+    "age": 32,
+    "course": "Software Engineering"
+  }
+}
