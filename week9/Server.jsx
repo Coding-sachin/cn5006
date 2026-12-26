@@ -6,7 +6,7 @@ const app = express();
 const PORT = 5000;
 
 const MONGO_URI =
-"mongodb+srv://sachinsah4555_db_user:Sachin@cluster0.ufu2c9v.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0";
+"mongodb+srv://sachinsah4555_db_user:SACHIN54321@cluster0.ufu2c9v.mongodb.net/Employee?retryWrites=true&w=majority&appName=Cluster0";
 
 // Middleware
 app.use(cors());
